@@ -1,0 +1,28 @@
+{
+  "name": "capa-chain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CAPA-Chain: long-horizon safety lineage & SOP regression guard for Atlassian Forge",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint:forge": "forge lint"
+  },
+  "dependencies": {
+    "@forge/api": "*",
+    "@forge/bridge": "*",
+    "@forge/events": "^3.0.12",
+    "@forge/kvs": "^2.1.4",
+    "@forge/react": "^12.6.1",
+    "@forge/resolver": "*",
+    "react": "^18.2.0"
+  },
+  "devDependencies": {
+    "@forge/cli": "^14.2.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.2.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
